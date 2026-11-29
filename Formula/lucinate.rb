@@ -5,21 +5,21 @@
 class Lucinate < Formula
   desc "Terminal-native chat client for OpenClaw, Hermes, Ollama and OpenAI-compatible providers"
   homepage "https://github.com/lucinate-ai/lucinate"
-  version "1.25.0"
+  version "1.26.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/lucinate-ai/lucinate/releases/download/v1.25.0/lucinate_1.25.0_darwin_amd64.tar.gz"
-      sha256 "112da1215755c9ba5b00c9cde00272bdc0eb897d49132357535877ef995813fb"
+      url "https://github.com/lucinate-ai/lucinate/releases/download/v1.26.0/lucinate_1.26.0_darwin_amd64.tar.gz"
+      sha256 "de9a72eb774980f3bd9302d5c3c0372ea06c2bcedd72e0a651640dc3714555ef"
 
       define_method(:install) do
         bin.install "lucinate"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/lucinate-ai/lucinate/releases/download/v1.25.0/lucinate_1.25.0_darwin_arm64.tar.gz"
-      sha256 "7bb72eb69aa7aa051eb5fe4a4cfaea05381c2ea15392a4e35546bea2e12c91a1"
+      url "https://github.com/lucinate-ai/lucinate/releases/download/v1.26.0/lucinate_1.26.0_darwin_arm64.tar.gz"
+      sha256 "9689e70533468b75a0accc631d476299b187a95527f7c3355a5ea5e0b82b965c"
 
       define_method(:install) do
         bin.install "lucinate"
@@ -29,15 +29,15 @@ class Lucinate < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lucinate-ai/lucinate/releases/download/v1.25.0/lucinate_1.25.0_linux_amd64.tar.gz"
-      sha256 "164d415dcb9abe3d8bfc403be071bb10aa8272def36132486de55ba69f038c5f"
+      url "https://github.com/lucinate-ai/lucinate/releases/download/v1.26.0/lucinate_1.26.0_linux_amd64.tar.gz"
+      sha256 "e94509f792391503c6360dc35642b513127ab90b373c898bbc6f3542ad1aafe2"
       define_method(:install) do
         bin.install "lucinate"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lucinate-ai/lucinate/releases/download/v1.25.0/lucinate_1.25.0_linux_arm64.tar.gz"
-      sha256 "7a2d5c83bd78a5c7f851b3a489cb6a1eda288c5ccc7ce73d852216b5d3b1ab7b"
+      url "https://github.com/lucinate-ai/lucinate/releases/download/v1.26.0/lucinate_1.26.0_linux_arm64.tar.gz"
+      sha256 "ac832bda3928e894985edd4843b69e42113c9d2808355c9c025d8e0306d3c239"
       define_method(:install) do
         bin.install "lucinate"
       end
